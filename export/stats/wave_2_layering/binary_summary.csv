@@ -1,0 +1,4 @@
+family,survey_id,device,option_a,option_b,q10_k_a,q10_k_b,q10_pct_b,q10_ci_low,q10_ci_high,q10_odds_b,q10_odds_low,q10_odds_high,q10_cohen_g,q10_p_raw,comp_mean_pct_b,comp_sd_pct,comp_median_pct_b,comp_iqr_pct,comp_n_nonzero,comp_wilcoxon_w,comp_r_rb,comp_p_raw,q10_p_holm,comp_p_holm
+Epistemic Paradata (Standard vs. Layered),S3.3,Mobile,Standard,Layered,17,32,65.3,51.3,77.1,1.88,1.05,3.39,0.153,0.04438416098714981,64.5,36.2,70.0,60.0,45,292.5,0.435,0.009618073377373599,0.08876832197429962,0.028854220132120797
+Epistemic Paradata (Standard vs. Layered),S3.4,PC,Standard,Layered,16,33,67.3,53.4,78.8,2.06,1.14,3.75,0.173,0.021294114141387155,63.5,39.0,80.0,70.0,46,327.0,0.395,0.01670387919850336,0.06388234242416146,0.028854220132120797
+Epistemic Paradata (Standard vs. Layered),S3.5,HMD,Standard,Layered,17,32,65.3,51.3,77.1,1.88,1.05,3.39,0.153,0.04438416098714981,63.7,37.8,70.0,60.0,46,321.0,0.406,0.013805925028106614,0.08876832197429962,0.028854220132120797

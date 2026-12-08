@@ -1,0 +1,2 @@
+survey_id,condition,n,q10_rank_mobile,q10_rank_pc,q10_rank_hmd,q10_pl_mobile,q10_pl_pc,q10_pl_hmd,q10_chi2,q10_kendall_w,q10_p_raw,comp_rank_mobile,comp_rank_pc,comp_rank_hmd,comp_chi2,comp_kendall_w,comp_p_raw,q10_p_holm,comp_p_holm
+S3.2,Interactive Unity Layered,35,2.51,1.91,1.57,0.137,0.337,0.526,15.94,0.228,0.0003451855113371533,2.59,1.84,1.57,45.87,0.655,1.097478316992034e-10,0.0003451855113371533,1.097478316992034e-10

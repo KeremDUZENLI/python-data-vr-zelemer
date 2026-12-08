@@ -1,0 +1,19 @@
+family,survey_id,device,construct,mean_pct_b,p_raw,p_holm
+Epistemic Paradata (Standard vs. Layered),S3.3,Mobile,Presence,64.3,0.023140931308743732,0.09256372523497493
+Epistemic Paradata (Standard vs. Layered),S3.3,Mobile,Visual Fidelity,66.3,0.007660761135179473,0.03830380567589736
+Epistemic Paradata (Standard vs. Layered),S3.3,Mobile,Usability,64.3,0.026856695507524397,0.09256372523497493
+Epistemic Paradata (Standard vs. Layered),S3.3,Mobile,Spatial Cognition,68.4,0.0035004758217558273,0.021002854930534963
+Epistemic Paradata (Standard vs. Layered),S3.3,Mobile,Visual Comfort,53.1,0.7754496546815659,0.7754496546815659
+Epistemic Paradata (Standard vs. Layered),S3.3,Mobile,Overall Preference,65.3,0.04438416098714981,0.09256372523497493
+Epistemic Paradata (Standard vs. Layered),S3.4,PC,Presence,60.2,0.1228226481013925,0.2562993994721836
+Epistemic Paradata (Standard vs. Layered),S3.4,PC,Visual Fidelity,63.3,0.04233022912136072,0.16932091648544287
+Epistemic Paradata (Standard vs. Layered),S3.4,PC,Usability,59.2,0.15985367483762747,0.2562993994721836
+Epistemic Paradata (Standard vs. Layered),S3.4,PC,Spatial Cognition,69.4,0.0030042622393982835,0.018025573436389702
+Epistemic Paradata (Standard vs. Layered),S3.4,PC,Visual Comfort,63.3,0.08543313315739454,0.2562993994721836
+Epistemic Paradata (Standard vs. Layered),S3.4,PC,Overall Preference,67.3,0.021294114141387155,0.10647057070693577
+Epistemic Paradata (Standard vs. Layered),S3.5,HMD,Presence,67.3,0.007931923532795267,0.03965961766397633
+Epistemic Paradata (Standard vs. Layered),S3.5,HMD,Visual Fidelity,60.2,0.10475748984973063,0.31427246954919186
+Epistemic Paradata (Standard vs. Layered),S3.5,HMD,Usability,57.1,0.2857506303730243,0.5057394603352066
+Epistemic Paradata (Standard vs. Layered),S3.5,HMD,Spatial Cognition,71.4,0.0010393630991335228,0.0062361785948011365
+Epistemic Paradata (Standard vs. Layered),S3.5,HMD,Visual Comfort,59.2,0.2528697301676033,0.5057394603352066
+Epistemic Paradata (Standard vs. Layered),S3.5,HMD,Overall Preference,65.3,0.04438416098714981,0.17753664394859925

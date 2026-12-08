@@ -1,0 +1,4 @@
+family,survey_id,device,n_discriminating,q10_pct_b,q10_p_raw,comp_mean_pct_b,comp_r_rb,comp_p_raw,q10_p_holm,comp_p_holm
+Epistemic Paradata (Standard vs. Layered),S3.3,Mobile,25,56.0,0.6900379657745361,54.4,0.208,0.4012826194730821,1.0,1.0
+Epistemic Paradata (Standard vs. Layered),S3.4,PC,22,59.1,0.5234670639038086,50.5,-0.011,0.9676536992535165,1.0,1.0
+Epistemic Paradata (Standard vs. Layered),S3.5,HMD,22,54.5,0.8318119049072266,50.9,0.053,0.8377389301142378,1.0,1.0

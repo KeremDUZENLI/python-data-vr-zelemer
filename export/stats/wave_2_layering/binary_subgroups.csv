@@ -1,0 +1,7 @@
+family,subgroup,survey_id,device,level_1,level_2,level_1_mean_pct_b,level_2_mean_pct_b,q10_fisher_p_raw,comp_mwu_p_raw,q10_fisher_p_holm,comp_mwu_p_holm
+Epistemic Paradata (Standard vs. Layered),vr_exposure,S3.3,Mobile,naive,exposed,84.0,55.9,0.05220028473889943,0.009388571750050473,0.15660085421669828,0.02816571525015142
+Epistemic Paradata (Standard vs. Layered),vr_exposure,S3.4,PC,naive,exposed,76.7,57.6,0.32381198362436775,0.08896803579988255,0.40316418110873287,0.1779360715997651
+Epistemic Paradata (Standard vs. Layered),vr_exposure,S3.5,HMD,naive,exposed,78.0,57.4,0.20158209055436643,0.09317290867468433,0.40316418110873287,0.1779360715997651
+Epistemic Paradata (Standard vs. Layered),gender,S3.3,Mobile,male,female,60.3,74.0,0.20158209055436632,0.21591285643574776,0.6047462716630989,0.6477385693072433
+Epistemic Paradata (Standard vs. Layered),gender,S3.4,PC,male,female,59.4,72.7,0.7433919937855773,0.27954338103592935,1.0,0.6477385693072433
+Epistemic Paradata (Standard vs. Layered),gender,S3.5,HMD,male,female,62.6,66.0,1.0,0.5886099973658434,1.0,0.6477385693072433

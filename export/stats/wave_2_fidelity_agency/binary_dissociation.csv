@@ -1,0 +1,7 @@
+family,survey_id,device,option_a,option_b,perceptual_pct_b,ergonomic_pct_b,delta_pp,wilcoxon_w,r_rb,p_raw,p_holm
+Rendering Fidelity (Lumion vs. Unity),S1.3,Mobile,Lumion,Unity,22.1,21.1,1.0,121.0,0.123,0.601800872146058,1.0
+Rendering Fidelity (Lumion vs. Unity),S1.4,PC,Lumion,Unity,21.8,23.8,-2.0,98.5,0.062,0.8076581665674948,1.0
+Rendering Fidelity (Lumion vs. Unity),S1.5,HMD,Lumion,Unity,19.0,22.4,-3.4,90.0,-0.053,0.840101976030512,1.0
+Spatial Agency (Panorama vs. Interactive),S2.3,Mobile,Panorama,Interactive,72.1,66.7,5.4,129.5,0.203,0.3732134837303599,0.4675864943946797
+Spatial Agency (Panorama vs. Interactive),S2.4,PC,Panorama,Interactive,74.1,70.7,3.4,65.5,0.311,0.23379324719733985,0.4675864943946797
+Spatial Agency (Panorama vs. Interactive),S2.5,HMD,Panorama,Interactive,68.4,55.1,13.3,93.5,0.467,0.036673179425847656,0.11001953827754296

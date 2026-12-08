@@ -1,0 +1,13 @@
+family,subgroup,survey_id,device,level_1,level_2,level_1_mean_pct_b,level_2_mean_pct_b,q10_fisher_p_raw,comp_mwu_p_raw,q10_fisher_p_holm,comp_mwu_p_holm
+Wave 1 Pilot,vr_exposure,E01,Mobile,naive,exposed,12.7,16.2,0.6351954287728044,0.5576436639329339,1.0,1.0
+Wave 1 Pilot,vr_exposure,E02,HMD,naive,exposed,24.0,25.3,0.7164642860328616,0.44806541160164737,1.0,1.0
+Wave 1 Pilot,vr_exposure,E03,Cross-Device,naive,exposed,40.7,50.3,1.0,0.4288461940151248,1.0,1.0
+Wave 1 Pilot,vr_exposure,E04,Cross-Device,naive,exposed,61.3,50.0,1.0,0.2796939151665879,1.0,1.0
+Wave 1 Pilot,vr_exposure,E05,Cross-Device,naive,exposed,52.0,38.8,0.11417468264175404,0.1480045626653737,0.6850480958505243,0.8880273759922422
+Wave 1 Pilot,vr_exposure,E06,Cross-Device,naive,exposed,46.0,56.2,0.35201976734633844,0.4123131567442655,1.0,1.0
+Wave 1 Pilot,gender,E01,Mobile,male,female,15.6,14.0,0.6351954287728044,0.7388233889564071,1.0,1.0
+Wave 1 Pilot,gender,E02,HMD,male,female,20.3,35.3,0.021483643291953416,0.30282350449816875,0.1289018597517205,1.0
+Wave 1 Pilot,gender,E03,Cross-Device,male,female,41.5,60.7,0.3632515080029593,0.13506386756651445,1.0,0.6753193378325723
+Wave 1 Pilot,gender,E04,Cross-Device,male,female,47.6,66.7,0.22056331114874939,0.11219168518189669,0.8822532445949975,0.6731501110913801
+Wave 1 Pilot,gender,E05,Cross-Device,male,female,41.2,46.7,0.11417468264175404,0.3866121194605463,0.5708734132087702,1.0
+Wave 1 Pilot,gender,E06,Cross-Device,male,female,53.2,52.7,1.0,0.9477071316003637,1.0,1.0

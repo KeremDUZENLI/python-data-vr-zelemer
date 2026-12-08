@@ -1,0 +1,4 @@
+family,survey_id,device,option_a,option_b,perceptual_pct_b,ergonomic_pct_b,delta_pp,wilcoxon_w,r_rb,p_raw,p_holm
+Epistemic Paradata (Standard vs. Layered),S3.3,Mobile,Standard,Layered,66.3,60.5,5.8,86.0,0.377,0.11314000815200631,0.22628001630401262
+Epistemic Paradata (Standard vs. Layered),S3.4,PC,Standard,Layered,64.3,60.5,3.7,56.5,0.339,0.20455234484450913,0.22628001630401262
+Epistemic Paradata (Standard vs. Layered),S3.5,HMD,Standard,Layered,66.3,57.8,8.5,55.0,0.565,0.0198847903294948,0.0596543709884844

@@ -1,0 +1,13 @@
+variable,category,count,percent
+age,18-25,49,100.0
+gender,male,34,69.4
+gender,female,15,30.6
+vr_experience,rarely,31,63.3
+vr_experience,never,15,30.6
+vr_experience,often,3,6.1
+vr_exposure,exposed,34,69.4
+vr_exposure,naive,15,30.6
+field,Business Informatics,49,100.0
+group,Group 2,17,34.7
+group,Group 3,17,34.7
+group,Group 1,15,30.6

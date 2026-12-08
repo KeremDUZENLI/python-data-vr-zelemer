@@ -1,0 +1,37 @@
+family,survey_id,device,construct,mean_pct_b,p_raw,p_holm
+Rendering Fidelity (Lumion vs. Unity),S1.3,Mobile,Presence,20.4,3.42197110897684e-06,2.0531826653861043e-05
+Rendering Fidelity (Lumion vs. Unity),S1.3,Mobile,Visual Fidelity,23.5,2.4674457294443484e-05,7.402337188333045e-05
+Rendering Fidelity (Lumion vs. Unity),S1.3,Mobile,Usability,22.4,2.479126859498917e-05,7.402337188333045e-05
+Rendering Fidelity (Lumion vs. Unity),S1.3,Mobile,Spatial Cognition,22.4,9.047331907067887e-06,4.5236659535339434e-05
+Rendering Fidelity (Lumion vs. Unity),S1.3,Mobile,Visual Comfort,18.4,9.263546409954415e-06,4.5236659535339434e-05
+Rendering Fidelity (Lumion vs. Unity),S1.3,Mobile,Overall Preference,24.5,0.0004697573180081349,0.0004697573180081349
+Rendering Fidelity (Lumion vs. Unity),S1.4,PC,Presence,18.4,6.906563164693726e-07,3.453281582346863e-06
+Rendering Fidelity (Lumion vs. Unity),S1.4,PC,Visual Fidelity,24.5,6.249041395554194e-05,0.00012498082791108389
+Rendering Fidelity (Lumion vs. Unity),S1.4,PC,Usability,25.5,9.888398174613924e-05,0.00012498082791108389
+Rendering Fidelity (Lumion vs. Unity),S1.4,PC,Spatial Cognition,22.4,9.047331907067887e-06,3.618932762827155e-05
+Rendering Fidelity (Lumion vs. Unity),S1.4,PC,Visual Comfort,20.4,3.845911694355664e-05,0.00011537735083066991
+Rendering Fidelity (Lumion vs. Unity),S1.4,PC,Overall Preference,14.3,3.6245783263666453e-07,2.174746995819987e-06
+Rendering Fidelity (Lumion vs. Unity),S1.5,HMD,Presence,18.4,6.906563164693726e-07,3.453281582346863e-06
+Rendering Fidelity (Lumion vs. Unity),S1.5,HMD,Visual Fidelity,18.4,3.462306727975978e-07,2.0773840367855865e-06
+Rendering Fidelity (Lumion vs. Unity),S1.5,HMD,Usability,20.4,1.8646063481805932e-06,7.458425392722373e-06
+Rendering Fidelity (Lumion vs. Unity),S1.5,HMD,Spatial Cognition,20.4,3.42197110897684e-06,1.0265913326930521e-05
+Rendering Fidelity (Lumion vs. Unity),S1.5,HMD,Visual Comfort,26.5,0.001402688503695515,0.001402688503695515
+Rendering Fidelity (Lumion vs. Unity),S1.5,HMD,Overall Preference,18.4,9.263546409954415e-06,1.852709281990883e-05
+Spatial Agency (Panorama vs. Interactive),S2.3,Mobile,Presence,74.5,0.00029673231129314053,0.0017803938677588432
+Spatial Agency (Panorama vs. Interactive),S2.3,Mobile,Visual Fidelity,69.4,0.0013200437675611979,0.0052801750702447916
+Spatial Agency (Panorama vs. Interactive),S2.3,Mobile,Usability,65.3,0.019149571500766134,0.019149571500766134
+Spatial Agency (Panorama vs. Interactive),S2.3,Mobile,Spatial Cognition,72.4,0.00035852252875322654,0.0017926126437661327
+Spatial Agency (Panorama vs. Interactive),S2.3,Mobile,Visual Comfort,69.4,0.009399241523873059,0.018798483047746117
+Spatial Agency (Panorama vs. Interactive),S2.3,Mobile,Overall Preference,73.5,0.001402688503695515,0.0052801750702447916
+Spatial Agency (Panorama vs. Interactive),S2.4,PC,Presence,81.6,2.273506663161604e-06,1.3641039978969625e-05
+Spatial Agency (Panorama vs. Interactive),S2.4,PC,Visual Fidelity,70.4,0.002028231148452079,0.00561075401478206
+Spatial Agency (Panorama vs. Interactive),S2.4,PC,Usability,74.5,9.888398174613924e-05,0.0004944199087306962
+Spatial Agency (Panorama vs. Interactive),S2.4,PC,Spatial Cognition,70.4,0.001565402258002548,0.00561075401478206
+Spatial Agency (Panorama vs. Interactive),S2.4,PC,Visual Comfort,63.3,0.08543313315739454,0.08543313315739454
+Spatial Agency (Panorama vs. Interactive),S2.4,PC,Overall Preference,73.5,0.001402688503695515,0.00561075401478206
+Spatial Agency (Panorama vs. Interactive),S2.5,HMD,Presence,73.5,0.0004523942602980245,0.002714365561788147
+Spatial Agency (Panorama vs. Interactive),S2.5,HMD,Visual Fidelity,69.4,0.004620683963359919,0.023103419816799597
+Spatial Agency (Panorama vs. Interactive),S2.5,HMD,Usability,56.1,0.34278171114791145,0.6855634222958229
+Spatial Agency (Panorama vs. Interactive),S2.5,HMD,Spatial Cognition,62.2,0.07044042927208799,0.28176171708835196
+Spatial Agency (Panorama vs. Interactive),S2.5,HMD,Visual Comfort,53.1,0.7754496546815659,0.7754496546815659
+Spatial Agency (Panorama vs. Interactive),S2.5,HMD,Overall Preference,61.2,0.15240777196147803,0.4572233158844341

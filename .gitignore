@@ -1,0 +1,25 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Virtual Environments
+.env/
+.venv/
+env/
+venv/
+myEnv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE & Editor Configurations
+.vscode/
+.idea/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# Private Raw Data & Unmasked Exports (Contains Student PII)
+data/
+export/csv_clean/
